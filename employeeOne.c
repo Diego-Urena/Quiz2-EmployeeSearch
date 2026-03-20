@@ -1,7 +1,7 @@
 #include <string.h>
 #include "Employee.h"
 
-PtrToEmployee searchEmployeeByNumber(PtrToConstEmployee ptr, int tableSize, long targetNumber) {
+static PtrToEmployee searchEmployeeByNumber(PtrToConstEmployee ptr, int tableSize, long targetNumber) {
     const PtrToConstEmployee endPtr = ptr + tableSize;
     for (; ptr < endPtr; ptr++) {
         if (ptr->number == targetNumber)
@@ -10,7 +10,7 @@ PtrToEmployee searchEmployeeByNumber(PtrToConstEmployee ptr, int tableSize, long
     return NULL;
 }
 
-PtrToEmployee searchEmployeeByName(PtrToConstEmployee ptr, int tableSize, char * targetName) {
+static PtrToEmployee searchEmployeeByName(PtrToConstEmployee ptr, int tableSize, char * targetName) {
     const PtrToConstEmployee endPtr = ptr + tableSize;
     for (; ptr < endPtr; ptr++) {
         if (strcmp(ptr->name, targetName) == 0) 
@@ -19,7 +19,7 @@ PtrToEmployee searchEmployeeByName(PtrToConstEmployee ptr, int tableSize, char *
     return NULL;
 }
 
-PtrToEmployee searchEmployeeByPhone(PtrToConstEmployee ptr, int tableSize, char * targetPhone) {
+static PtrToEmployee searchEmployeeByPhone(PtrToConstEmployee ptr, int tableSize, char * targetPhone) {
     const PtrToConstEmployee endPtr = ptr + tableSize;
     for (; ptr < endPtr; ptr++) {
         if (strcmp(ptr->name, targetPhone) == 0)
@@ -28,7 +28,7 @@ PtrToEmployee searchEmployeeByPhone(PtrToConstEmployee ptr, int tableSize, char 
     return NULL;
 }
 
-PtrToEmployee searchEmployeeBySalary(PtrToConstEmployee ptr, int tableSize, double targetSalary) {
+static PtrToEmployee searchEmployeeBySalary(PtrToConstEmployee ptr, int tableSize, double targetSalary) {
     const PtrToConstEmployee endPtr = ptr + tableSize;
     for (; ptr < endPtr; ptr++) {
         if (ptr->salary == targetSalary) 
