@@ -6,7 +6,7 @@ int main(void) {
     PtrToEmployee searchEmployeeTable(PtrToConstEmployee ptr, int tableSize, const void * targetPtr, int (*functionPtr)(const void *, PtrToConstEmployee));
     int compareEmployeePhone(const void * targetPtr, PtrToConstEmployee tableValuePtr);
     int compareEmployeeSalary(const void * targetPtr, PtrToConstEmployee tableValuePtr);
-    //why do all this main and not outside?
+
     extern Employee EmployeeTable[];
     extern const int EmployeeTableEntries;
 
