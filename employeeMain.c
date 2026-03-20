@@ -39,7 +39,7 @@ int main(void) {
     }
 
     double faultySalary = 999;
-    matchPtr = searchEmployeeBySalary(EmployeeTable, EmployeeTableEntries, briansSalary);
+    matchPtr = searchEmployeeBySalary(EmployeeTable, EmployeeTableEntries, faultySalary);
     if (matchPtr != NULL) {
         printf("Employee salary 999 is in the record %d\n", matchPtr - EmployeeTable);
     }
